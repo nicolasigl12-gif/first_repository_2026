@@ -8,3 +8,4 @@ This is the repository for the activity 1.
 - Added the gitignore file to the repository.
 - Added the src folder with the hello_word.c file to the repository.
 - Added the LICENSE file to the repository.
+- Created a new branch named dev.
