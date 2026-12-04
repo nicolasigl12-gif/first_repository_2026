@@ -12,3 +12,4 @@ This is the repository for the activity 1.
 - Created a new file in src folder.
 - Added a contributor file.
 - Created a new branch named dev2.
+- Created a new file in src folder.
