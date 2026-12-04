@@ -1,1 +1,2 @@
 - [Nicolas Iglesias](https://github.com/nicolasigl12-gif) - Owner
+- [David Campano Diez](https://github.com/david-campano-diez) - Collaborator
